@@ -1,6 +1,6 @@
 ﻿(English below)
 
-TITLOMAT 1.0
+TITLOMAT 1.1
 © 2026 Shoxi Labs
 https://shoxi-labs.github.io/titlomat/
 shoxilabs.dev@gmail.com
